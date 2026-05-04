@@ -38,11 +38,11 @@
   }
 
   .btn-primary {
-    @apply relative px-8 py-3 bg-accent text-white font-bold rounded-none overflow-hidden transition-all duration-300 hover:shadow-[0_0_20px_rgba(255, 60, 0, 0.5)];
+    @apply relative px-8 py-3 bg-accent text-white font-bold rounded-none overflow-hidden transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,60,0,0.5)];
   }
 
   .container-custom {
-    @apply max-w-7xl mx-auto px-6;
+    @apply max-w-7xl mx-auto px-4 sm:px-6 md:px-8;
   }
 }
 
